@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AI Role Roadmap Generator">
-  <rect width="512" height="512" rx="112" fill="#0f766e"/>
-  <text x="256" y="256" dy=".35em" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="200" font-weight="800" fill="#ffffff">AR</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Tech Jobs Roadmap icon"><rect width="512" height="512" rx="112" fill="#0f766e"/><path d="M160 382c0-64 212-40 212-110s-150-40-150-100" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M222 172V128l54 18-54 18" stroke="#99f6e4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="#99f6e4"/><circle cx="160" cy="382" r="18" fill="#fff"/></svg>
