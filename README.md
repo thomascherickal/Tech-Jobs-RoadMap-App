@@ -26,8 +26,9 @@ The project runs completely client-side in the browser, requiring **zero backend
 
 -   `index.html` — Semantic, SEO-optimized layout with Outfit and Plus Jakarta Sans fonts.
 -   `static/styles.css` — High-tech cosmic stylesheet built with responsive design variables.
--   `static/app.js` — Client-side logic for live difficulty computation, link injections, and browser PDF rendering.
--   `static/roadmaps-data.js` — Large repository of comprehensive 12-month upskilling paths and technical instructions.
+-   `static/*.js` — Small modules (each under 100 lines): matching and difficulty scoring, rendering, live preview, data loading and browser PDF rendering.
+-   `static/roadmaps-data.json` and `static/references.json` — The 12-month upskilling paths and extra reference links, loaded at start.
+-   `scripts/check-lines.js` — Fails when any code file passes 100 lines (`npm run check:lines`).
 -   `.nojekyll` — Bypasses Jekyll processing when deploying directly on GitHub Pages.
 
 ---
