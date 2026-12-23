@@ -1,4 +1,4 @@
-// Runs static/app.js in a sandbox with a fake DOM, so tests can drive it like the page does.
+// Runs the static/ modules in a sandbox with a fake DOM, so tests can drive it like the page does.
 const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 const vm = require('node:vm');

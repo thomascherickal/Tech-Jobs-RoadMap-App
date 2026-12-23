@@ -1,4 +1,4 @@
-// Unit tests for the roadmap matching, scoring and text helpers in static/app.js.
+// Unit tests for the roadmap matching, scoring and text helpers in the static/ modules.
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { loadApp, catalog } = require('./app-harness');

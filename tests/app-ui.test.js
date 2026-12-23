@@ -1,4 +1,4 @@
-// Integration tests: load static/app.js against a fake page and drive its form, preview and buttons.
+// Integration tests: load the static/ modules against a fake page and drive its form, preview and buttons.
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { loadApp, catalog, month } = require('./app-harness');
