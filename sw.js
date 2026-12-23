@@ -1,6 +1,6 @@
 /* Offline support for AI Role Roadmap Generator: the app shell is cached on install, pages load network-first, assets stale-while-revalidate. */
-const CACHE = 'ai-roadmap-v1';
-const SHELL = ["./", "index.html", "manifest.webmanifest", "pwa-register.js", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "static/styles.css", "static/app.js", "static/roadmaps-data.js"];
+const CACHE = 'ai-roadmap-v2';
+const SHELL = ["./", "index.html", "manifest.webmanifest", "pwa-register.js", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "static/styles.css", "static/state.js", "static/util.js", "static/match.js", "static/render.js", "static/pdf-draw.js", "static/pdf-month.js", "static/pdf.js", "static/preview.js", "static/data-load.js", "static/main.js", "static/roadmaps-data.json", "static/references.json"];
 const STATIC_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'cdn.tailwindcss.com', 'unpkg.com'];
 
 self.addEventListener('install', (event) => {
