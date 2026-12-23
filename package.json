@@ -3,6 +3,7 @@
   "private": true,
   "description": "A personalised 12-month upskilling roadmap into AI roles.",
   "scripts": {
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-include='*.js' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/*.test.js"
   }
 }
